@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#f6f7f5" />
+    <meta
+      name="description"
+      content="RailSathi connects you with your train community and helpful journey tools."
+    />
+    <title>RailSathi — Better journeys, together</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <aside class="sidebar" aria-label="Main navigation">
+        <a class="brand" href="#page-home" data-page-link="home" aria-label="RailSathi home">
+          <span class="brand-mark" aria-hidden="true">r</span>
+          <span>rail<span class="brand-light">sathi</span></span>
+        </a>
+
+        <div class="sidebar-label">YOUR JOURNEY</div>
+        <nav class="nav-list">
+          <button class="nav-item active" type="button" data-page-link="home">
+            <span class="nav-icon" aria-hidden="true">⌂</span> Overview
+          </button>
+          <button class="nav-item" type="button" data-page-link="community">
+            <span class="nav-icon" aria-hidden="true">◉</span> Train community
+            <span class="nav-badge">4</span>
+          </button>
+          <button class="nav-item" type="button" data-page-link="swaps">
+            <span class="nav-icon" aria-hidden="true">⇄</span> Seat exchange
+          </button>
+          <button class="nav-item" type="button" data-page-link="safety">
+            <span class="nav-icon" aria-hidden="true">♡</span> Safety & help
+          </button>
+          <button class="nav-item" type="button" data-page-link="services">
+            <span class="nav-icon" aria-hidden="true">✳</span> Journey services
+          </button>
+        </nav>
+
+        <div class="sidebar-bottom">
+          <div class="help-card">
+            <span class="help-spark" aria-hidden="true">✳</span>
+            <strong>Need a hand?</strong>
+            <p>Your travel companion is always here.</p>
+            <button type="button" class="help-link" data-open-assistant>Ask Sathi <span aria-hidden="true">↗</span></button>
+          </div>
+          <button class="profile-button" type="button" aria-label="Your profile">
+            <span class="avatar avatar-indigo">A</span>
+            <span class="profile-copy"><strong>Arjun Mehta</strong><small>Traveller</small></span>
+            <span class="profile-more" aria-hidden="true">···</span>
+          </button>
+        </div>
+      </aside>
+
+      <div class="app-main">
+        <header class="topbar">
+          <div class="mobile-brand">
+            <span class="brand-mark" aria-hidden="true">r</span>
+            <span>rail<span class="brand-light">sathi</span></span>
+          </div>
+          <div class="breadcrumb"><span>My journey</span><span class="crumb-slash">/</span><strong id="page-title">Overview</strong></div>
+          <div class="topbar-actions">
+            <span class="date-label" id="today-label"></span>
+            <button class="icon-button notification-button" type="button" aria-label="Notifications">
+              <span aria-hidden="true">♧</span><i></i>
+            </button>
+          </div>
+        </header>
+
+        <main class="content">
+          <section class="page active" id="page-home" data-page="home">
+            <div class="welcome-row">
+              <div>
+                <p class="eyebrow">YOUR JOURNEY, MADE BETTER</p>
+                <h1>Good morning, Arjun <span class="wave" aria-hidden="true">✦</span></h1>
+                <p class="welcome-subtitle">A little more connected, wherever the tracks take you.</p>
+              </div>
+              <button class="primary-button compact-button" type="button" data-focus-pnr>
+                <span aria-hidden="true">＋</span> Add a journey
+              </button>
+            </div>
+
+            <article class="journey-card">
+              <div class="journey-top">
+                <div class="journey-label"><span class="live-dot"></span> YOUR NEXT JOURNEY <span class="demo-tag">DEMO</span></div>
+                <button class="more-button" type="button" aria-label="Journey options">···</button>
+              </div>
+              <div class="route-row">
+                <div class="station">
+                  <span class="station-time">16:00</span>
+                  <strong>Mumbai Central</strong>
+                  <small>MMCT · Today</small>
+                </div>
+                <div class="route-line" aria-label="Non-stop route">
+                  <span>5h 10m</span><i></i><b aria-hidden="true">🚆</b>
+                </div>
+                <div class="station station-arrival">
+                  <span class="station-time">21:10</span>
+                  <strong>New Delhi</strong>
+                  <small>NDLS · Tomorrow</small>
+                </div>
+              </div>
+              <div class="journey-divider"></div>
+              <div class="journey-bottom">
+                <div class="train-info">
+                  <span class="train-icon" aria-hidden="true">▤</span>
+                  <span><strong>12951 <span class="muted-separator">·</span> Mumbai Rajdhani</strong><small>1A · Coach H1 · Berth 12</small></span>
+                </div>
+                <button type="button" class="text-button" data-page-link="community">Open community <span aria-hidden="true">↗</span></button>
+              </div>
+            </article>
+
+            <div class="section-heading">
+              <div><h2>Your travel circle</h2><p>Good things happen when travellers connect.</p></div>
+              <button class="subtle-button" type="button" data-page-link="community">View community <span aria-hidden="true">→</span></button>
+            </div>
+            <div class="feature-grid">
+              <button class="feature-card community-feature" type="button" data-page-link="community">
+                <span class="feature-icon purple-icon" aria-hidden="true">◎</span>
+                <span class="feature-copy"><strong>Train community</strong><small>Meet the people on your train</small></span>
+                <span class="feature-arrow" aria-hidden="true">↗</span>
+                <span class="feature-bottom"><span class="avatar-stack"><i>R</i><i>S</i><i>A</i></span><span>+28 travellers</span><span class="online-dot"></span> active now</span>
+              </button>
+              <button class="feature-card swap-feature" type="button" data-page-link="swaps">
+                <span class="feature-icon orange-icon" aria-hidden="true">⇄</span>
+                <span class="feature-copy"><strong>Seat exchange</strong><small>Find a berth that works for you</small></span>
+                <span class="feature-arrow" aria-hidden="true">↗</span>
+                <span class="feature-bottom"><span class="mini-count">3</span> requests on your train</span>
+              </button>
+            </div>
+
+            <div class="section-heading updates-heading">
+              <div><h2>Journey updates</h2><p>Helpful things from your travel circle.</p></div>
+              <button class="subtle-button" type="button" data-page-link="community">See all <span aria-hidden="true">→</span></button>
+            </div>
+            <article class="update-card">
+              <span class="update-avatar avatar-peach">N</span>
+              <div class="update-content">
+                <div class="update-meta"><strong>Neha K.</strong><span>·</span><span>Coach H1</span><span class="update-time">12 min ago</span></div>
+                <p>Does anyone know if there’s a good chai stop before Surat? ☕</p>
+                <button type="button" class="reply-link" data-page-link="community">Reply in community <span aria-hidden="true">→</span></button>
+              </div>
+              <span class="topic-pill">Station tips</span>
+            </article>
+
+            <div class="section-heading small-heading">
+              <div><h2>Here when you need us</h2><p>A few thoughtful extras for the way.</p></div>
+            </div>
+            <div class="quick-grid">
+              <button class="quick-card safety-quick" type="button" data-page-link="safety">
+                <span class="quick-icon" aria-hidden="true">♡</span><span><strong>Travel safely</strong><small>People you can count on</small></span><span class="quick-arrow" aria-hidden="true">↗</span>
+              </button>
+              <button class="quick-card services-quick" type="button" data-page-link="services">
+                <span class="quick-icon" aria-hidden="true">✳</span><span><strong>Little journey helpers</strong><small>Food, rides & more</small></span><span class="quick-arrow" aria-hidden="true">↗</span>
+              </button>
+            </div>
+
+            <article class="pnr-card" id="pnr-card">
+              <div class="pnr-icon" aria-hidden="true">▤</div>
+              <div class="pnr-copy"><h2>Bring your journey on board</h2><p>Enter your PNR or add a ticket to preview your travel community.</p></div>
+              <form class="pnr-form" id="pnr-form">
+                <label class="sr-only" for="pnr-input">10-digit PNR number</label>
+                <input id="pnr-input" name="pnr" inputmode="numeric" autocomplete="off" maxlength="10" placeholder="Enter 10-digit PNR" />
+                <button type="submit" class="primary-button">Find my journey <span aria-hidden="true">→</span></button>
+                <label class="upload-button" for="ticket-upload"><span aria-hidden="true">↥</span> Upload ticket</label>
+                <input class="sr-only" id="ticket-upload" type="file" accept="image/*,.pdf,application/pdf" />
+              </form>
+              <p class="pnr-note" id="pnr-message" aria-live="polite">Demo only — real PNR verification and ticket scanning aren’t connected yet.</p>
+            </article>
+            <footer class="page-footer">Made for the little moments that make a journey. <span>♥</span></footer>
+          </section>
+
+          <section class="page" id="page-community" data-page="community">
+            <div class="page-intro"><p class="eyebrow">12951 · MUMBAI RAJDHANI</p><h1>Your train, your people.</h1><p>Say hello to fellow travellers and make the miles feel shorter.</p></div>
+            <div class="community-banner"><div><span class="live-dot"></span> JOURNEY COMMUNITY <span class="demo-tag">DEMO</span><h2>Good evening, fellow travellers 👋</h2><p>32 travellers are in this community. Be kind, be helpful, and enjoy the ride.</p></div><div class="banner-avatars"><span class="avatar avatar-indigo">A</span><span class="avatar avatar-peach">N</span><span class="avatar avatar-green">R</span><span class="avatar avatar-lavender">S</span><small>+28</small></div></div>
+            <div class="community-layout">
+              <div class="chat-panel">
+                <div class="panel-top"><div><h2>Train chat</h2><p><span class="online-dot"></span> 8 people chatting</p></div><button class="subtle-button" type="button" id="topic-button">＋ Start a topic</button></div>
+                <div class="topic-strip"><button class="topic-chip selected" type="button">All messages</button><button class="topic-chip" type="button">Station tips</button><button class="topic-chip" type="button">Journey updates</button></div>
+                <div class="messages" id="messages" aria-live="polite">
+                  <div class="message"><span class="avatar avatar-peach">N</span><div><div class="message-meta"><strong>Neha K.</strong><span>H1 · 12 min ago</span></div><div class="message-bubble">Does anyone know if there’s a good chai stop before Surat? ☕</div><button class="reply-link message-reply" type="button">♡ 2 <span>Reply</span></button></div></div>
+                  <div class="message"><span class="avatar avatar-green">R</span><div><div class="message-meta"><strong>Rahul S.</strong><span>B3 · 9 min ago</span></div><div class="message-bubble">The pantry chai is pretty good today! Also, the staff mentioned we’re running on time.</div><button class="reply-link message-reply" type="button">♡ 1 <span>Reply</span></button></div></div>
+                  <div class="message message-mine"><span class="avatar avatar-indigo">A</span><div><div class="message-meta"><strong>You</strong><span>H1 · 4 min ago</span></div><div class="message-bubble">Thanks! A hot chai sounds perfect right about now ☕</div></div></div>
+                </div>
+                <form class="chat-compose" id="chat-form"><label class="sr-only" for="chat-input">Write a message</label><input id="chat-input" placeholder="Share something with your train..." maxlength="500" /><button class="send-button" type="submit" aria-label="Send message">↑</button></form>
+                <p class="demo-disclaimer">Demo community — messages are only visible in this browser.</p>
+              </div>
+              <aside class="community-aside"><div class="aside-card"><span class="aside-icon" aria-hidden="true">✳</span><h3>Good to know</h3><p>Keep personal information private. A little kindness makes every journey better.</p></div><div class="aside-card station-card"><span class="eyebrow">UP NEXT</span><h3>Surat <span>ST</span></h3><p>Expected around 19:25</p><div class="station-status"><span class="online-dot"></span> On schedule <small>Demo update</small></div></div><button class="safety-link-card" type="button" data-page-link="safety"><span>♡</span><strong>Need a little help?</strong><small>See your safety options</small><span class="feature-arrow">↗</span></button></aside>
+            </div>
+          </section>
+
+          <section class="page" id="page-swaps" data-page="swaps">
+            <div class="page-intro"><p class="eyebrow">A LITTLE MORE COMFORT</p><h1>Find your kind of seat.</h1><p>Browse seat exchange requests from travellers on your train.</p></div>
+            <div class="swap-summary"><span class="swap-summary-icon">⇄</span><div><strong>Seat exchange, made thoughtful.</strong><p>Connect directly with fellow travellers. Please agree any change with railway staff.</p></div><span class="demo-tag">DEMO</span></div>
+            <div class="filters-row"><div class="filter-label">Browse requests</div><label class="filter-select"><span class="sr-only">Filter by coach</span><select id="coach-filter"><option value="all">All coaches</option><option value="H1">H1</option><option value="B3">B3</option><option value="A2">A2</option></select></label><label class="filter-select"><span class="sr-only">Filter by berth type</span><select id="berth-filter"><option value="all">All berth types</option><option value="Lower">Lower</option><option value="Upper">Upper</option><option value="Side lower">Side lower</option><option value="Window">Window</option></select></label><button class="primary-button compact-button" type="button" id="new-request-button">＋ Post a request</button></div>
+            <div class="swap-list" id="swap-list">
+              <article class="swap-card" data-coach="H1" data-berth="Lower"><div class="swap-person"><span class="avatar avatar-peach">P</span><div><strong>Priya M.</strong><small><span class="online-dot"></span> H1 · 1A</small></div></div><span class="request-type">Looking for a lower berth</span><p>Travelling with my mother. Happy to exchange my upper berth for a lower if anyone can help us out. 🙏</p><div class="swap-footer"><span>Posted 18 min ago</span><button type="button" class="outline-button swap-action">Offer an exchange <span aria-hidden="true">→</span></button></div></article>
+              <article class="swap-card" data-coach="B3" data-berth="Window"><div class="swap-person"><span class="avatar avatar-lavender">V</span><div><strong>Vikram D.</strong><small><span class="online-dot"></span> B3 · 3A</small></div></div><span class="request-type request-blue">Window seat request</span><p>Would love to swap my aisle seat for a window seat. Flexible on which row—thank you!</p><div class="swap-footer"><span>Posted 42 min ago</span><button type="button" class="outline-button swap-action">Offer an exchange <span aria-hidden="true">→</span></button></div></article>
+              <article class="swap-card" data-coach="H1" data-berth="Side lower"><div class="swap-person"><span class="avatar avatar-green">A</span><div><strong>Anita R.</strong><small><span class="online-dot"></span> H1 · 1A</small></div></div><span class="request-type request-green">Family seating</span><p>Hoping to sit near my family in H1. I have side lower 7 and can exchange for a nearby berth.</p><div class="swap-footer"><span>Posted 1 hr ago</span><button type="button" class="outline-button swap-action">Offer an exchange <span aria-hidden="true">→</span></button></div></article>
+            </div>
+            <p class="empty-state hidden" id="swap-empty">No requests match those filters. Try another coach or berth type.</p>
+          </section>
+
+          <section class="page" id="page-safety" data-page="safety">
+            <div class="page-intro"><p class="eyebrow">HERE FOR EACH OTHER</p><h1>A little reassurance goes a long way.</h1><p>Find help from your train community and keep the right contacts close.</p></div>
+            <div class="safety-notice"><span>♡</span><div><strong>You’re not alone on this journey.</strong><p>Your location and alerts are not shared unless you choose to send them. This demo does not contact railway staff or emergency services.</p></div></div>
+            <div class="sos-grid"><article class="sos-card medical-card"><span class="sos-icon">✚</span><p class="eyebrow">URGENT ASSISTANCE</p><h2>Medical help</h2><p>Let nearby passengers know you need a hand. Include your coach and berth so they can find you.</p><button class="primary-button" type="button" data-alert="medical">Request medical help <span>→</span></button></article><article class="sos-card safety-card"><span class="sos-icon">♡</span><p class="eyebrow">PERSONAL SAFETY</p><h2>Ask for support</h2><p>Reach out to fellow travellers nearby or let someone you trust know where you are.</p><button class="outline-button" type="button" data-alert="safety">Ask nearby travellers <span>→</span></button></article></div>
+            <div class="helpline-section"><div><p class="eyebrow">IMPORTANT NUMBERS</p><h2>Help is just a call away.</h2><p>Keep these railway and emergency contacts handy.</p></div><div class="helpline-list"><a href="tel:139"><span class="helpline-icon">☎</span><span><strong>Railway enquiry & assistance</strong><small>Indian Railways helpline</small></span><b>139 ↗</b></a><a href="tel:112"><span class="helpline-icon helpline-red">!</span><span><strong>Emergency response</strong><small>National emergency number</small></span><b>112 ↗</b></a></div></div>
+            <div class="trusted-card"><span class="trusted-icon">♧</span><div><h3>Stay close to your people</h3><p>Trusted contact alerts and live location sharing can be set up when account services are connected.</p></div><button type="button" class="subtle-button" data-toast="Trusted contacts will be available when account services are connected.">Set up contacts <span>→</span></button></div>
+          </section>
+
+          <section class="page" id="page-services" data-page="services">
+            <div class="page-intro"><p class="eyebrow">THE LITTLE THINGS THAT HELP</p><h1>Make the journey yours.</h1><p>Explore thoughtful travel services for the rest of the way.</p></div>
+            <div class="services-grid">
+              <article class="service-card food-service"><span class="service-icon">☼</span><span class="service-tag">ON YOUR TRAIN</span><h2>A good meal, right on time.</h2><p>Browse onboard food options and plan a meal for your journey.</p><button type="button" class="outline-button service-action" data-service="Food ordering">Explore food options <span>→</span></button><span class="service-decoration" aria-hidden="true">✳</span></article>
+              <article class="service-card porter-service"><span class="service-icon">▣</span><span class="service-tag">AT THE STATION</span><h2>A hand with your bags.</h2><p>Find out about porter assistance at your station.</p><button type="button" class="outline-button service-action" data-service="Porter assistance">Explore porter help <span>→</span></button><span class="service-decoration" aria-hidden="true">↗</span></article>
+              <article class="service-card cab-service"><span class="service-icon">⌁</span><span class="service-tag">WHEN YOU ARRIVE</span><h2>Your next stop, sorted.</h2><p>Plan a ride from the station to wherever you’re headed next.</p><button type="button" class="outline-button service-action" data-service="Destination rides">Explore local rides <span>→</span></button><span class="service-decoration" aria-hidden="true">✳</span></article>
+              <article class="service-card local-service"><span class="service-icon">◎</span><span class="service-tag">FROM YOUR COMMUNITY</span><h2>Good local advice.</h2><p>Ask fellow travellers for tips about stations along your route.</p><button type="button" class="outline-button" data-page-link="community">Ask the community <span>→</span></button><span class="service-decoration" aria-hidden="true">✧</span></article>
+            </div>
+            <div class="assistant-promo"><div class="assistant-orb">✳</div><div><p class="eyebrow">YOUR JOURNEY COMPANION</p><h2>Have a travel question?</h2><p>Ask Sathi for a hand with journey FAQs, station tips and more.</p></div><button class="primary-button" type="button" data-open-assistant>Chat with Sathi <span>→</span></button></div>
+            <p class="services-disclaimer">Service booking and live railway information are not connected in this demo.</p>
+          </section>
+        </main>
+      </div>
+    </div>
+
+    <nav class="mobile-nav" aria-label="Mobile navigation">
+      <button class="mobile-nav-item active" type="button" data-page-link="home"><span>⌂</span><small>Home</small></button>
+      <button class="mobile-nav-item" type="button" data-page-link="community"><span>◉</span><small>Community</small></button>
+      <button class="mobile-nav-item" type="button" data-page-link="swaps"><span>⇄</span><small>Swaps</small></button>
+      <button class="mobile-nav-item" type="button" data-page-link="safety"><span>♡</span><small>Safety</small></button>
+      <button class="mobile-nav-item" type="button" data-page-link="services"><span>✳</span><small>Services</small></button>
+    </nav>
+
+    <dialog class="app-dialog" id="app-dialog">
+      <form method="dialog" class="dialog-close-form"><button class="dialog-close" aria-label="Close dialog">×</button></form>
+      <div id="dialog-content"></div>
+    </dialog>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+    <script src="app.js"></script>
+  </body>
+</html>
